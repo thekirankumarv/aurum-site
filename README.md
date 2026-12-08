@@ -56,7 +56,7 @@ Take the 1080-wide PNGs from the app repo's `screenshots/`, convert them to 720 
 
 ## Deploy
 
-Hosted on Vercel (`vercel deploy --prod`).
+Hosted on Vercel and connected to this repo: every push to `main` deploys to production, and pull requests get preview URLs.
 
 ## License
 
