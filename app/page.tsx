@@ -1,7 +1,7 @@
 import { Mark } from "./mark";
 import { Shot } from "./shot";
 import { shots } from "./shots";
-import { LATEST, RELEASES, REPO, SITE, latest } from "./site";
+import { COFFEE, LATEST, RELEASES, REPO, SITE, latest } from "./site";
 import { Tour, type Step } from "./tour";
 
 export const revalidate = 3600;
@@ -377,6 +377,9 @@ export default async function Home() {
         <span className="foot-links">
           <a href={REPO}>Source</a>
           <a href={RELEASES}>Releases</a>
+          <a href={COFFEE} target="_blank" rel="noopener noreferrer">
+            Buy me a coffee
+          </a>
         </span>
       </footer>
     </>

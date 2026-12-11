@@ -1,6 +1,7 @@
 export const SITE = "https://aurumrates.vercel.app";
 export const REPO = "https://github.com/thekirankumarv/aurum";
 export const RELEASES = `${REPO}/releases`;
+export const COFFEE = "https://buymeacoffee.com/thekirankumarv";
 export const LATEST = `${RELEASES}/latest`;
 const API = "https://api.github.com/repos/thekirankumarv/aurum/releases/latest";
 
